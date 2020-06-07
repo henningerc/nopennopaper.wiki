@@ -1,5 +1,7 @@
 Important links (yes some are pretty basic stuff)
 
+* dbdiagram.io: https://dbdiagram.io/home
+
 * Create a connection for SQLAlchemy: https://docs.sqlalchemy.org/en/13/core/engines.html
 * PyDantic-Tutorial: https://pydantic-docs.helpmanual.io/
 * ConfigParser: https://docs.python.org/3/library/configparser.html
